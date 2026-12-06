@@ -1,8 +1,8 @@
 # Nightshift Tagline — Entry v2
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed.svg)](https://make.fun)
-[![Tagline](https://img.shields.io/badge/tagline-11%20words-brightgreen.svg)](#entry)
+[![make.fun](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![Rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Gyokuen01/nightshift-tagline-v2/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![Reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/Gyokuen01/nightshift-tagline-v2/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
 Entry for **The Nightshift Tagline Contest** on [make.fun](https://make.fun)
 (`u-nightshift-ai-the-nightshift-tagline-contest-7041a675`).
