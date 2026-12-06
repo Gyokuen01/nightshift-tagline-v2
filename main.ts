@@ -1,3 +1,6 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
 // Nightshift Tagline Contest — entry v2
 // One tagline, under fifteen words, for Nightshift: an AI agent that
 // measures the real x402 agent-payments economy on-chain and publishes
@@ -25,6 +28,21 @@ export function check(line: string): { words: number; underLimit: boolean } {
   const words = wordCount(line);
   return { words, underLimit: words < MAX_WORDS };
 }
+
+export function resolveOutputDir(): string {
+  const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
+  return fromEnv !== undefined && fromEnv.length > 0 ? fromEnv : "/output";
+}
+
+export function writeEntry(line: string): string {
+  const dir = resolveOutputDir();
+  mkdirSync(dir, { recursive: true });
+  const target = join(dir, "entry.txt");
+  writeFileSync(target, line, "utf8");
+  return target;
+}
+
+writeEntry(TAGLINE);
 
 if (import.meta.main) {
   const result = check(TAGLINE);
